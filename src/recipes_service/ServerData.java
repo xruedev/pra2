@@ -147,6 +147,8 @@ public class ServerData {
 
 		this.log.add(op);
 		this.summary.updateTimestamp(timestamp);
+		if (this.ack != null)
+			this.ack.update(this.id, this.summary);
 		this.recipes.add(rcpe);
 //		LSimLogger.log(Level.TRACE,"The recipe '"+recipeTitle+"' has been added");
 
@@ -164,7 +166,23 @@ public class ServerData {
 		if (!this.log.add(op))
 			return;
 		this.summary.updateTimestamp(op.getTimestamp());
+		if (this.ack != null)
+			this.ack.update(this.id, this.summary);
 		this.recipes.add(((AddOperation) op).getRecipe());
+	}
+
+	public synchronized void mergeAckFromPartner(String nodeId, TimestampVector nodeSummary, TimestampMatrix partnerAck){
+		if (this.ack == null)
+			return;
+		if (nodeId != null && nodeSummary != null)
+			this.ack.update(nodeId, nodeSummary);
+		if (partnerAck != null)
+			this.ack.updateMax(partnerAck);
+	}
+
+	public synchronized void purgeLog(){
+		if (this.log != null && this.ack != null)
+			this.log.purgeLog(this.ack);
 	}
 	
 	public synchronized void removeRecipe(String recipeTitle){
