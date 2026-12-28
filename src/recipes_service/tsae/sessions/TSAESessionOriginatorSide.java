@@ -92,64 +92,73 @@ public class TSAESessionOriginatorSide extends TimerTask{
 		
 		LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] TSAE session");
 		
+		Socket socket = null;
 		try {
-			Socket socket = new Socket(n.getAddress(), n.getPort());
+			socket = new Socket(n.getAddress(), n.getPort());
 			ObjectInputStream_DS in = new ObjectInputStream_DS(socket.getInputStream());
 			ObjectOutputStream_DS out = new ObjectOutputStream_DS(socket.getOutputStream());
 
-			TimestampVector localSummary = null;
-			TimestampMatrix localAck = null;
+			// snapshot of the local summary
+			TimestampVector localSummary = serverData.getSummary().clone();
+			// ToDo: the ack matrix is not used in phase 2
+			TimestampMatrix localAck = serverData.getAck();
 
 			// Send to partner: local's summary and ack
-			Message	msg = new MessageAErequest(localSummary, localAck);
+			Message msg = new MessageAErequest(localSummary, localAck);
 			msg.setSessionNumber(current_session_number);
-            out.writeObject(msg);
+			out.writeObject(msg);
 			LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] sent message: "+msg);
 
-            // receive operations from partner
+			// receive operations from partner
 			msg = (Message) in.readObject();
 			LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] received message: "+msg);
 			while (msg.type() == MsgType.OPERATION){
-				// ...
+				serverData.applyOperation(((MessageOperation) msg).getOperation());
 				msg = (Message) in.readObject();
 				LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] received message: "+msg);
 			}
 
-            // receive partner's summary and ack
+			// receive partner's summary and ack
 			if (msg.type() == MsgType.AE_REQUEST){
-				// ...
-				
-				// send operations
-				
-				//...
-					msg.setSessionNumber(current_session_number);
-					out.writeObject(msg);
-					LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] sent message: "+msg);
+				// send the operations missing at the partner's side
+				TimestampVector partnerSummary = ((MessageAErequest) msg).getSummary();
+				List<Operation> missing = serverData.getLog().listNewer(partnerSummary);
+				for (int i = 0; i < missing.size(); i++){
+					Message opMsg = new MessageOperation(missing.get(i));
+					opMsg.setSessionNumber(current_session_number);
+					out.writeObject(opMsg);
+					LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] sent message: "+opMsg);
+				}
 
 				// send and "end of TSAE session" message
-				msg = new MessageEndTSAE();  
+				msg = new MessageEndTSAE();
 				msg.setSessionNumber(current_session_number);
-	            out.writeObject(msg);					
+				out.writeObject(msg);
 				LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] sent message: "+msg);
 
 				// receive message to inform about the ending of the TSAE session
 				msg = (Message) in.readObject();
 				LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] received message: "+msg);
 				if (msg.type() == MsgType.END_TSAE){
-					// 
+					// session successfully closed
 				}
-
-			}			
-			socket.close();
+			}
 		} catch (ClassNotFoundException e) {
-			// TODO Auto-generated catch block
-			LSimLogger.log(Level.FATAL, "[TSAESessionOriginatorSide] [session: "+current_session_number+"]" + e.getMessage());
-			e.printStackTrace();
-            System.exit(1);
-		}catch (IOException e) {
-	    }
+			LSimLogger.log(Level.ERROR, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] " + e);
+		} catch (IOException e) {
+			// expected when the partner disconnects (churn): end the session silently
+		} catch (RuntimeException e) {
+			// an uncaught exception inside this TimerTask would cancel the TSAE timer: log it and go on
+			LSimLogger.log(Level.ERROR, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] " + e);
+		} finally {
+			if (socket != null){
+				try {
+					socket.close();
+				} catch (IOException e) {
+				}
+			}
+		}
 
-		
 		LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] End TSAE session");
 	}
 }

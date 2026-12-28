@@ -95,7 +95,7 @@ public class ServerData {
 	
 	/**
 	 * Starts the execution
-	 * @param participantss
+	 * @param participants
 	 */
 	public void startTSAE(Hosts participants){
 		this.participants = participants;
@@ -150,6 +150,21 @@ public class ServerData {
 		this.recipes.add(rcpe);
 //		LSimLogger.log(Level.TRACE,"The recipe '"+recipeTitle+"' has been added");
 
+	}
+
+	/**
+	 * Applies an operation received from another server during a TSAE session.
+	 */
+	public synchronized void applyOperation(Operation op){
+		if (op == null || op.getTimestamp() == null)
+			return;
+		// ToDo: For phase 2 remove operations are ignored, update in next phases
+		if (op.getType() != OperationType.ADD)
+			return;
+		if (!this.log.add(op))
+			return;
+		this.summary.updateTimestamp(op.getTimestamp());
+		this.recipes.add(((AddOperation) op).getRecipe());
 	}
 	
 	public synchronized void removeRecipe(String recipeTitle){
