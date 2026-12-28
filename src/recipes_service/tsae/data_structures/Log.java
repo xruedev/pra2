@@ -25,6 +25,7 @@ import java.util.Enumeration;
 import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
+import java.util.Map;
 import java.util.Vector;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -99,10 +100,23 @@ public class Log implements Serializable{
 	 * @param sum
 	 * @return list of operations
 	 */
-	public List<Operation> listNewer(TimestampVector sum){
-
-		// return generated automatically. Remove it when implementing your solution 
-		return null;
+	public synchronized List<Operation> listNewer(TimestampVector sum){
+		List<Operation> missing = new Vector<Operation>();
+		if (sum == null)
+			return missing;
+		for (Map.Entry<String, List<Operation>> entry : log.entrySet()){
+			String node = entry.getKey();
+			List<Operation> sublog = entry.getValue();
+			Timestamp seen = sum.getLast(node);
+			for (Operation op : sublog){
+				Timestamp ts = op.getTimestamp();
+				if (ts == null)
+					continue;
+				if (seen == null || ts.compare(seen) > 0)
+					missing.add(op);
+			}
+		}
+		return missing;
 	}
 	
 	/**
