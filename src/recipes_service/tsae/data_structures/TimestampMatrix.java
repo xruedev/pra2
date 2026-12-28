@@ -22,6 +22,7 @@ package recipes_service.tsae.data_structures;
 
 import java.io.Serializable;
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.Enumeration;
 import java.util.List;
 import java.util.Iterator;
@@ -50,17 +51,26 @@ public class TimestampMatrix implements Serializable{
 	 * @param node
 	 * @return the timestamp vector of node in this timestamp matrix
 	 */
-	TimestampVector getTimestampVector(String node){
-		
-		// return generated automatically. Remove it when implementing your solution 
-		return null;
+	synchronized TimestampVector getTimestampVector(String node){
+		if (node == null)
+			return null;
+		return timestampMatrix.get(node);
 	}
 	
 	/**
 	 * Merges two timestamp matrix taking the elementwise maximum
 	 * @param tsMatrix
 	 */
-	public void updateMax(TimestampMatrix tsMatrix){
+	public synchronized void updateMax(TimestampMatrix tsMatrix){
+		if (tsMatrix == null)
+			return;
+		for (String node : tsMatrix.timestampMatrix.keySet()){
+			TimestampVector other = tsMatrix.timestampMatrix.get(node);
+			TimestampVector local = timestampMatrix.get(node);
+			if (other == null || local == null)
+				continue;
+			local.updateMax(other);
+		}
 	}
 	
 	/**
@@ -68,7 +78,13 @@ public class TimestampMatrix implements Serializable{
 	 * @param node
 	 * @param tsVector
 	 */
-	public void update(String node, TimestampVector tsVector){
+	public synchronized void update(String node, TimestampVector tsVector){
+		if (node == null || tsVector == null)
+			return;
+		// rows only exist for the members of the group, we ignore unknown nodes
+		if (!timestampMatrix.containsKey(node))
+			return;
+		timestampMatrix.put(node, tsVector.clone());
 	}
 	
 	/**
@@ -76,29 +92,45 @@ public class TimestampMatrix implements Serializable{
 	 * @return a timestamp vector containing, for each node, 
 	 * the timestamp known by all participants
 	 */
-	public TimestampVector minTimestampVector(){
-
-		// return generated automatically. Remove it when implementing your solution 
-		return null;
+	public synchronized TimestampVector minTimestampVector(){
+		TimestampVector min = null;
+		for (String node : timestampMatrix.keySet()){
+			TimestampVector row = timestampMatrix.get(node);
+			if (row == null)
+				continue;
+			if (min == null)
+				min = row.clone();
+			else
+				min.mergeMin(row);
+		}
+		return min;
 	}
 	
 	/**
 	 * clone
 	 */
-	public TimestampMatrix clone(){
-
-		// return generated automatically. Remove it when implementing your solution 
-		return null;
+	public synchronized TimestampMatrix clone(){
+		TimestampMatrix copy = new TimestampMatrix(Collections.<String>emptyList());
+		for (String node : timestampMatrix.keySet()){
+			TimestampVector row = timestampMatrix.get(node);
+			if (row != null)
+				copy.timestampMatrix.put(node, row.clone());
+		}
+		return copy;
 	}
 	
 	/**
 	 * equals
 	 */
 	@Override
-	public boolean equals(Object obj) {
-
-		// return generated automatically. Remove it when implementing your solution 
-		return false;
+	public synchronized boolean equals(Object obj) {
+		if (obj == null || getClass() != obj.getClass())
+			return false;
+		TimestampMatrix other = (TimestampMatrix) obj;
+		if (timestampMatrix == null) {
+			return other.timestampMatrix == null;
+		}
+		return timestampMatrix.equals(other.timestampMatrix);
 	}
 
 	
