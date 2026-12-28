@@ -126,7 +126,29 @@ public class Log implements Serializable{
 	 * ackSummary. 
 	 * @param ack: ackSummary.
 	 */
-	public void purgeLog(TimestampMatrix ack){
+	public synchronized void purgeLog(TimestampMatrix ack){
+		if (ack == null)
+			return;
+		TimestampVector threshold = ack.minTimestampVector();
+		if (threshold == null)
+			return;
+		for (Map.Entry<String, List<Operation>> entry : log.entrySet()){
+			String node = entry.getKey();
+			List<Operation> sublog = entry.getValue();
+			if (sublog == null)
+				continue;
+			Timestamp t = threshold.getLast(node);
+			// unknown node in the threshold purge nothing from this host
+			if (t == null)
+				continue;
+			Iterator<Operation> it = sublog.iterator();
+			while (it.hasNext()){
+				Timestamp ts = it.next().getTimestamp();
+				if (ts == null || ts.compare(t) > 0)
+					break;
+				it.remove();
+			}
+		}
 	}
 
 	/**

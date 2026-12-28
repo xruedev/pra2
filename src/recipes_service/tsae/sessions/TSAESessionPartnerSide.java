@@ -73,7 +73,11 @@ public class TSAESessionPartnerSide extends Thread{
 			LSimLogger.log(Level.TRACE, "[TSAESessionPartnerSide] [session: "+current_session_number+"] TSAE session");
 			LSimLogger.log(Level.TRACE, "[TSAESessionPartnerSide] [session: "+current_session_number+"] received message: "+ msg);
 			if (msg.type() == MsgType.AE_REQUEST){
+				// the originator's id is not in the message: only merge its matrix
 				TimestampVector originatorSummary = ((MessageAErequest) msg).getSummary();
+				TimestampMatrix originatorAck = ((MessageAErequest) msg).getAck();
+				serverData.mergeAckFromPartner(null, null, originatorAck);
+
 				List<Operation> missing = serverData.getLog().listNewer(originatorSummary);
 				for (int i = 0; i < missing.size(); i++){
 					Message opMsg = new MessageOperation(missing.get(i));
@@ -82,10 +86,9 @@ public class TSAESessionPartnerSide extends Thread{
 					LSimLogger.log(Level.TRACE, "[TSAESessionPartnerSide] [session: "+current_session_number+"] sent message: "+ opMsg);
 				}
 
-				// send to originator: local's summary and ack
+				// send to originator: local's summary and ack (clones: no lock while writing)
 				TimestampVector localSummary = serverData.getSummary().clone();
-				// ToDo: the ack matrix is not used in phase 2
-				TimestampMatrix localAck = serverData.getAck();
+				TimestampMatrix localAck = serverData.getAck().clone();
 				msg = new MessageAErequest(localSummary, localAck);
 				msg.setSessionNumber(current_session_number);
 				out.writeObject(msg);
@@ -107,6 +110,8 @@ public class TSAESessionPartnerSide extends Thread{
 					msg.setSessionNumber(current_session_number);
 					out.writeObject(msg);
 					LSimLogger.log(Level.TRACE, "[TSAESessionPartnerSide] [session: "+current_session_number+"] sent message: "+ msg);
+					// session successfully closed: the matrix is up to date, purge safely
+					serverData.purgeLog();
 				}
 			}
 		} catch (ClassNotFoundException e) {

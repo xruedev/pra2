@@ -98,10 +98,8 @@ public class TSAESessionOriginatorSide extends TimerTask{
 			ObjectInputStream_DS in = new ObjectInputStream_DS(socket.getInputStream());
 			ObjectOutputStream_DS out = new ObjectOutputStream_DS(socket.getOutputStream());
 
-			// snapshot of the local summary
 			TimestampVector localSummary = serverData.getSummary().clone();
-			// ToDo: the ack matrix is not used in phase 2
-			TimestampMatrix localAck = serverData.getAck();
+			TimestampMatrix localAck = serverData.getAck().clone();
 
 			// Send to partner: local's summary and ack
 			Message msg = new MessageAErequest(localSummary, localAck);
@@ -120,8 +118,12 @@ public class TSAESessionOriginatorSide extends TimerTask{
 
 			// receive partner's summary and ack
 			if (msg.type() == MsgType.AE_REQUEST){
-				// send the operations missing at the partner's side
+				// merge the partner's ack matrix
 				TimestampVector partnerSummary = ((MessageAErequest) msg).getSummary();
+				TimestampMatrix partnerAck = ((MessageAErequest) msg).getAck();
+				serverData.mergeAckFromPartner(n.getId(), partnerSummary, partnerAck);
+
+				// send the operations missing at the partner's side
 				List<Operation> missing = serverData.getLog().listNewer(partnerSummary);
 				for (int i = 0; i < missing.size(); i++){
 					Message opMsg = new MessageOperation(missing.get(i));
@@ -140,7 +142,8 @@ public class TSAESessionOriginatorSide extends TimerTask{
 				msg = (Message) in.readObject();
 				LSimLogger.log(Level.TRACE, "[TSAESessionOriginatorSide] [session: "+current_session_number+"] received message: "+msg);
 				if (msg.type() == MsgType.END_TSAE){
-					// session successfully closed
+					// session successfully closed: the matrix is up to date, purge safely
+					serverData.purgeLog();
 				}
 			}
 		} catch (ClassNotFoundException e) {
