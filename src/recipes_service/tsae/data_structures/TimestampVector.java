@@ -24,9 +24,11 @@ package recipes_service.tsae.data_structures;
 
 import java.io.Serializable;
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.Enumeration;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 import edu.uoc.dpcs.lsim.logger.LoggerManager.Level;
@@ -83,7 +85,23 @@ public class TimestampVector implements Serializable{
 	 * merge in another vector, taking the elementwise maximum
 	 * @param tsVector (a timestamp vector)
 	 */
-	public void updateMax(TimestampVector tsVector){
+	public synchronized void updateMax(TimestampVector tsVector){
+		if (tsVector == null)
+			return;
+
+		for (Map.Entry<String, Timestamp> entry : tsVector.timestampVector.entrySet()){
+			String node = entry.getKey();
+			Timestamp other = entry.getValue();
+			if (other == null)
+				continue;
+			Timestamp lastReceived = timestampVector.get(node);
+			// nodes not belonging to the group are not part of the summary
+			if (lastReceived == null)
+				continue;
+			// keep the greatest timestamp per node
+			if (lastReceived.compare(other) < 0)
+				timestampVector.put(node, other);
+		}
 	}
 	
 	/**
@@ -92,10 +110,10 @@ public class TimestampVector implements Serializable{
 	 * @return the last timestamp issued by node that has been
 	 * received.
 	 */
-	public Timestamp getLast(String node){
-		
-		// return generated automatically. Remove it when implementing your solution 
-		return null;
+	public synchronized Timestamp getLast(String node){
+		if (node == null)
+			return null;
+		return timestampVector.get(node);
 	}
 	
 	/**
@@ -104,16 +122,27 @@ public class TimestampVector implements Serializable{
 	 * After merging, local node will have the smallest timestamp for each node.
 	 *  @param tsVector (timestamp vector)
 	 */
-	public void mergeMin(TimestampVector tsVector){
+	public synchronized void mergeMin(TimestampVector tsVector){
+		if (tsVector == null)
+			return;
+		for (Map.Entry<String, Timestamp> entry : timestampVector.entrySet()){
+			String node = entry.getKey();
+			Timestamp lastReceived = entry.getValue();
+			Timestamp other = tsVector.timestampVector.get(node);
+			if (lastReceived == null || other == null)
+				continue;
+			if (lastReceived.compare(other) > 0)
+				timestampVector.put(node, other);
+		}
 	}
 	
 	/**
 	 * clone
 	 */
-	public TimestampVector clone(){
-		
-		// return generated automatically. Remove it when implementing your solution 
-		return null;
+	public synchronized TimestampVector clone(){
+		TimestampVector copy = new TimestampVector(Collections.<String>emptyList());
+		copy.timestampVector.putAll(this.timestampVector);
+		return copy;
 	}
 	
 	/**
