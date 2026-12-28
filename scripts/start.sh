@@ -17,6 +17,13 @@
 
 sleep 1
 
+# Classpath separator depends on the platform running Java:
+# Git Bash / MSYS / Cygwin on Windows use ';', Linux and WSL use ':'.
+case "$(uname -s)" in
+	MINGW*|MSYS*|CYGWIN*) CP="../bin;../lib/*" ;;
+	*) CP="../bin:../lib/*" ;;
+esac
+
 LOCAL_TEST_SERVER="true"
 PHASE1="false"
 for TOKEN in $*
@@ -31,34 +38,38 @@ done
 
 if [ $PHASE1 = "true" ]; then
 # phase 1
-	java -cp ../bin:../lib/* recipes_service.test.Phase1TestServer $* &
+	java -cp "$CP" recipes_service.test.Phase1TestServer $* &
 	sleep 1
 #	java -cp ../bin:../../LSim-libraries/* recipes_service.Phase1 $*
-	java -cp ../bin:../lib/* recipes_service.Phase1 $* 
+	java -cp "$CP" recipes_service.Phase1 $* 
 else
 	# phase 2 to 4
 	if [ $LOCAL_TEST_SERVER = "true" ]; then
-		java -cp ../bin:../lib/* recipes_service.test.TestServer $* &
+		java -cp "$CP" recipes_service.test.TestServer $* &
 		sleep 1
 	fi
 
 	sleep 1
 
-	java -cp ../bin:../lib/* recipes_service.test.SendArgsToTestServer $*
+	java -cp "$CP" recipes_service.test.SendArgsToTestServer $*
 
 	sleep 3
 
 	for (( i = 0 ; i < $2; i++ ))
 	do
-	FILE="f_$i"
 		if [ $2 -le 4 ]; then
-			# runs each java process in a different terminal emulator window
-			#gnome-terminal -x java -cp ../bin:../lib/* recipes_service.Server $* >$FILE &
-			gnome-terminal -x java -cp ../bin:../lib/* recipes_service.Server $* &
+			# runs each java process in a different terminal window when possible
+			if command -v gnome-terminal >/dev/null 2>&1; then
+				gnome-terminal -x java -cp "$CP" recipes_service.Server $* &
+			elif command -v cmd.exe >/dev/null 2>&1; then
+				# Git Bash on Windows: open a native console window per server
+				cmd.exe //c start "" java -cp "$CP" recipes_service.Server $*
+			else
+				java -cp "$CP" recipes_service.Server $* &
+			fi
 		else
 			# runs all java processes in the same terminal emulator window
-	#		java -cp ../bin:../lib/* recipes_service.Server $* >$FILE &
-			java -cp ../bin:../lib/* recipes_service.Server $* &
+			java -cp "$CP" recipes_service.Server $* &
 		fi
 	done
 fi
