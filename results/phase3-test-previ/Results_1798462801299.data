@@ -1,0 +1,769 @@
+
+##### 2026/12/28 13:00:01
+----- [Server@192.168.1.185:35000] Result:
+ 
+Node id: Server@192.168.1.185:35000
+Recipes: {bpmdmslf=[bpmdmslf, Content--bpmdmslf, Server@192.168.1.185:35006], bwhrgcek=[bwhrgcek, Content--bwhrgcek, Server@192.168.1.185:35007], ccrmktfh=[ccrmktfh, Content--ccrmktfh, Server@192.168.1.185:35003], diallugt=[diallugt, Content--diallugt, Server@192.168.1.185:35001], dkalpcft=[dkalpcft, Content--dkalpcft, Server@192.168.1.185:35006], dksbtbul=[dksbtbul, Content--dksbtbul, Server@192.168.1.185:35002], dqawblju=[dqawblju, Content--dqawblju, Server@192.168.1.185:35003], dvrhutqp=[dvrhutqp, Content--dvrhutqp, Server@192.168.1.185:35003], efpmlqwl=[efpmlqwl, Content--efpmlqwl, Server@192.168.1.185:35004], hgrnyufs=[hgrnyufs, Content--hgrnyufs, Server@192.168.1.185:35000], hkobgtya=[hkobgtya, Content--hkobgtya, Server@192.168.1.185:35003], hpvpkvff=[hpvpkvff, Content--hpvpkvff, Server@192.168.1.185:35004], ipbwexqg=[ipbwexqg, Content--ipbwexqg, Server@192.168.1.185:35001], jwunsgtf=[jwunsgtf, Content--jwunsgtf, Server@192.168.1.185:35007], lfhktvac=[lfhktvac, Content--lfhktvac, Server@192.168.1.185:35003], lmihcwvx=[lmihcwvx, Content--lmihcwvx, Server@192.168.1.185:35003], mdnjmrkj=[mdnjmrkj, Content--mdnjmrkj, Server@192.168.1.185:35005], mpdesaaw=[mpdesaaw, Content--mpdesaaw, Server@192.168.1.185:35005], nbtbgscm=[nbtbgscm, Content--nbtbgscm, Server@192.168.1.185:35005], nmwxbpyq=[nmwxbpyq, Content--nmwxbpyq, Server@192.168.1.185:35007], pgioncej=[pgioncej, Content--pgioncej, Server@192.168.1.185:35003], qmalmwug=[qmalmwug, Content--qmalmwug, Server@192.168.1.185:35009], qpppfyyy=[qpppfyyy, Content--qpppfyyy, Server@192.168.1.185:35000], rb^bhhqg=[rb^bhhqg, Content--rb^bhhqg, Server@192.168.1.185:35004], rbcatrbv=[rbcatrbv, Content--rbcatrbv, Server@192.168.1.185:35009], rcsmsodh=[rcsmsodh, Content--rcsmsodh, Server@192.168.1.185:35003], rjpfhned=[rjpfhned, Content--rjpfhned, Server@192.168.1.185:35001], tfcrcias=[tfcrcias, Content--tfcrcias, Server@192.168.1.185:35000], tpkjvpyq=[tpkjvpyq, Content--tpkjvpyq, Server@192.168.1.185:35004], vjpdedbl=[vjpdedbl, Content--vjpdedbl, Server@192.168.1.185:35007], vvraajgv=[vvraajgv, Content--vvraajgv, Server@192.168.1.185:35007], wapmdoyb=[wapmdoyb, Content--wapmdoyb, Server@192.168.1.185:35009], xydfhqcg=[xydfhqcg, Content--xydfhqcg, Server@192.168.1.185:35003], yalbejhw=[yalbejhw, Content--yalbejhw, Server@192.168.1.185:35004], ylbgguui=[ylbgguui, Content--ylbgguui, Server@192.168.1.185:35005]}
+Log: 
+Summary: Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Ack: Server@192.168.1.185:35005:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35006:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35003:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35004:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35001:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35002:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35000:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35009:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35007:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35008:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+
+##### 2026/12/28 13:00:01
+----- [Server@192.168.1.185:35002] Result:
+ 
+Node id: Server@192.168.1.185:35002
+Recipes: {bpmdmslf=[bpmdmslf, Content--bpmdmslf, Server@192.168.1.185:35006], bwhrgcek=[bwhrgcek, Content--bwhrgcek, Server@192.168.1.185:35007], ccrmktfh=[ccrmktfh, Content--ccrmktfh, Server@192.168.1.185:35003], diallugt=[diallugt, Content--diallugt, Server@192.168.1.185:35001], dkalpcft=[dkalpcft, Content--dkalpcft, Server@192.168.1.185:35006], dksbtbul=[dksbtbul, Content--dksbtbul, Server@192.168.1.185:35002], dqawblju=[dqawblju, Content--dqawblju, Server@192.168.1.185:35003], dvrhutqp=[dvrhutqp, Content--dvrhutqp, Server@192.168.1.185:35003], efpmlqwl=[efpmlqwl, Content--efpmlqwl, Server@192.168.1.185:35004], hgrnyufs=[hgrnyufs, Content--hgrnyufs, Server@192.168.1.185:35000], hkobgtya=[hkobgtya, Content--hkobgtya, Server@192.168.1.185:35003], hpvpkvff=[hpvpkvff, Content--hpvpkvff, Server@192.168.1.185:35004], ipbwexqg=[ipbwexqg, Content--ipbwexqg, Server@192.168.1.185:35001], jwunsgtf=[jwunsgtf, Content--jwunsgtf, Server@192.168.1.185:35007], lfhktvac=[lfhktvac, Content--lfhktvac, Server@192.168.1.185:35003], lmihcwvx=[lmihcwvx, Content--lmihcwvx, Server@192.168.1.185:35003], mdnjmrkj=[mdnjmrkj, Content--mdnjmrkj, Server@192.168.1.185:35005], mpdesaaw=[mpdesaaw, Content--mpdesaaw, Server@192.168.1.185:35005], nbtbgscm=[nbtbgscm, Content--nbtbgscm, Server@192.168.1.185:35005], nmwxbpyq=[nmwxbpyq, Content--nmwxbpyq, Server@192.168.1.185:35007], pgioncej=[pgioncej, Content--pgioncej, Server@192.168.1.185:35003], qmalmwug=[qmalmwug, Content--qmalmwug, Server@192.168.1.185:35009], qpppfyyy=[qpppfyyy, Content--qpppfyyy, Server@192.168.1.185:35000], rb^bhhqg=[rb^bhhqg, Content--rb^bhhqg, Server@192.168.1.185:35004], rbcatrbv=[rbcatrbv, Content--rbcatrbv, Server@192.168.1.185:35009], rcsmsodh=[rcsmsodh, Content--rcsmsodh, Server@192.168.1.185:35003], rjpfhned=[rjpfhned, Content--rjpfhned, Server@192.168.1.185:35001], tfcrcias=[tfcrcias, Content--tfcrcias, Server@192.168.1.185:35000], tpkjvpyq=[tpkjvpyq, Content--tpkjvpyq, Server@192.168.1.185:35004], vjpdedbl=[vjpdedbl, Content--vjpdedbl, Server@192.168.1.185:35007], vvraajgv=[vvraajgv, Content--vvraajgv, Server@192.168.1.185:35007], wapmdoyb=[wapmdoyb, Content--wapmdoyb, Server@192.168.1.185:35009], xydfhqcg=[xydfhqcg, Content--xydfhqcg, Server@192.168.1.185:35003], yalbejhw=[yalbejhw, Content--yalbejhw, Server@192.168.1.185:35004], ylbgguui=[ylbgguui, Content--ylbgguui, Server@192.168.1.185:35005]}
+Log: 
+Summary: Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Ack: Server@192.168.1.185:35005:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35006:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35003:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35004:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35001:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35002:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35000:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35009:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35007:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35008:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+
+##### 2026/12/28 13:00:01
+----- [Server@192.168.1.185:35001] Result:
+ 
+Node id: Server@192.168.1.185:35001
+Recipes: {bpmdmslf=[bpmdmslf, Content--bpmdmslf, Server@192.168.1.185:35006], bwhrgcek=[bwhrgcek, Content--bwhrgcek, Server@192.168.1.185:35007], ccrmktfh=[ccrmktfh, Content--ccrmktfh, Server@192.168.1.185:35003], diallugt=[diallugt, Content--diallugt, Server@192.168.1.185:35001], dkalpcft=[dkalpcft, Content--dkalpcft, Server@192.168.1.185:35006], dksbtbul=[dksbtbul, Content--dksbtbul, Server@192.168.1.185:35002], dqawblju=[dqawblju, Content--dqawblju, Server@192.168.1.185:35003], dvrhutqp=[dvrhutqp, Content--dvrhutqp, Server@192.168.1.185:35003], efpmlqwl=[efpmlqwl, Content--efpmlqwl, Server@192.168.1.185:35004], hgrnyufs=[hgrnyufs, Content--hgrnyufs, Server@192.168.1.185:35000], hkobgtya=[hkobgtya, Content--hkobgtya, Server@192.168.1.185:35003], hpvpkvff=[hpvpkvff, Content--hpvpkvff, Server@192.168.1.185:35004], ipbwexqg=[ipbwexqg, Content--ipbwexqg, Server@192.168.1.185:35001], jwunsgtf=[jwunsgtf, Content--jwunsgtf, Server@192.168.1.185:35007], lfhktvac=[lfhktvac, Content--lfhktvac, Server@192.168.1.185:35003], lmihcwvx=[lmihcwvx, Content--lmihcwvx, Server@192.168.1.185:35003], mdnjmrkj=[mdnjmrkj, Content--mdnjmrkj, Server@192.168.1.185:35005], mpdesaaw=[mpdesaaw, Content--mpdesaaw, Server@192.168.1.185:35005], nbtbgscm=[nbtbgscm, Content--nbtbgscm, Server@192.168.1.185:35005], nmwxbpyq=[nmwxbpyq, Content--nmwxbpyq, Server@192.168.1.185:35007], pgioncej=[pgioncej, Content--pgioncej, Server@192.168.1.185:35003], qmalmwug=[qmalmwug, Content--qmalmwug, Server@192.168.1.185:35009], qpppfyyy=[qpppfyyy, Content--qpppfyyy, Server@192.168.1.185:35000], rb^bhhqg=[rb^bhhqg, Content--rb^bhhqg, Server@192.168.1.185:35004], rbcatrbv=[rbcatrbv, Content--rbcatrbv, Server@192.168.1.185:35009], rcsmsodh=[rcsmsodh, Content--rcsmsodh, Server@192.168.1.185:35003], rjpfhned=[rjpfhned, Content--rjpfhned, Server@192.168.1.185:35001], tfcrcias=[tfcrcias, Content--tfcrcias, Server@192.168.1.185:35000], tpkjvpyq=[tpkjvpyq, Content--tpkjvpyq, Server@192.168.1.185:35004], vjpdedbl=[vjpdedbl, Content--vjpdedbl, Server@192.168.1.185:35007], vvraajgv=[vvraajgv, Content--vvraajgv, Server@192.168.1.185:35007], wapmdoyb=[wapmdoyb, Content--wapmdoyb, Server@192.168.1.185:35009], xydfhqcg=[xydfhqcg, Content--xydfhqcg, Server@192.168.1.185:35003], yalbejhw=[yalbejhw, Content--yalbejhw, Server@192.168.1.185:35004], ylbgguui=[ylbgguui, Content--ylbgguui, Server@192.168.1.185:35005]}
+Log: 
+Summary: Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Ack: Server@192.168.1.185:35005:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35006:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35003:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35004:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35001:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35002:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35000:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35009:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35007:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35008:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+
+##### 2026/12/28 13:00:01
+----- [Server@192.168.1.185:35003] Result:
+ 
+Node id: Server@192.168.1.185:35003
+Recipes: {bpmdmslf=[bpmdmslf, Content--bpmdmslf, Server@192.168.1.185:35006], bwhrgcek=[bwhrgcek, Content--bwhrgcek, Server@192.168.1.185:35007], ccrmktfh=[ccrmktfh, Content--ccrmktfh, Server@192.168.1.185:35003], diallugt=[diallugt, Content--diallugt, Server@192.168.1.185:35001], dkalpcft=[dkalpcft, Content--dkalpcft, Server@192.168.1.185:35006], dksbtbul=[dksbtbul, Content--dksbtbul, Server@192.168.1.185:35002], dqawblju=[dqawblju, Content--dqawblju, Server@192.168.1.185:35003], dvrhutqp=[dvrhutqp, Content--dvrhutqp, Server@192.168.1.185:35003], efpmlqwl=[efpmlqwl, Content--efpmlqwl, Server@192.168.1.185:35004], hgrnyufs=[hgrnyufs, Content--hgrnyufs, Server@192.168.1.185:35000], hkobgtya=[hkobgtya, Content--hkobgtya, Server@192.168.1.185:35003], hpvpkvff=[hpvpkvff, Content--hpvpkvff, Server@192.168.1.185:35004], ipbwexqg=[ipbwexqg, Content--ipbwexqg, Server@192.168.1.185:35001], jwunsgtf=[jwunsgtf, Content--jwunsgtf, Server@192.168.1.185:35007], lfhktvac=[lfhktvac, Content--lfhktvac, Server@192.168.1.185:35003], lmihcwvx=[lmihcwvx, Content--lmihcwvx, Server@192.168.1.185:35003], mdnjmrkj=[mdnjmrkj, Content--mdnjmrkj, Server@192.168.1.185:35005], mpdesaaw=[mpdesaaw, Content--mpdesaaw, Server@192.168.1.185:35005], nbtbgscm=[nbtbgscm, Content--nbtbgscm, Server@192.168.1.185:35005], nmwxbpyq=[nmwxbpyq, Content--nmwxbpyq, Server@192.168.1.185:35007], pgioncej=[pgioncej, Content--pgioncej, Server@192.168.1.185:35003], qmalmwug=[qmalmwug, Content--qmalmwug, Server@192.168.1.185:35009], qpppfyyy=[qpppfyyy, Content--qpppfyyy, Server@192.168.1.185:35000], rb^bhhqg=[rb^bhhqg, Content--rb^bhhqg, Server@192.168.1.185:35004], rbcatrbv=[rbcatrbv, Content--rbcatrbv, Server@192.168.1.185:35009], rcsmsodh=[rcsmsodh, Content--rcsmsodh, Server@192.168.1.185:35003], rjpfhned=[rjpfhned, Content--rjpfhned, Server@192.168.1.185:35001], tfcrcias=[tfcrcias, Content--tfcrcias, Server@192.168.1.185:35000], tpkjvpyq=[tpkjvpyq, Content--tpkjvpyq, Server@192.168.1.185:35004], vjpdedbl=[vjpdedbl, Content--vjpdedbl, Server@192.168.1.185:35007], vvraajgv=[vvraajgv, Content--vvraajgv, Server@192.168.1.185:35007], wapmdoyb=[wapmdoyb, Content--wapmdoyb, Server@192.168.1.185:35009], xydfhqcg=[xydfhqcg, Content--xydfhqcg, Server@192.168.1.185:35003], yalbejhw=[yalbejhw, Content--yalbejhw, Server@192.168.1.185:35004], ylbgguui=[ylbgguui, Content--ylbgguui, Server@192.168.1.185:35005]}
+Log: 
+Summary: Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Ack: Server@192.168.1.185:35005:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35006:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35003:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35004:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35001:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35002:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35000:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35009:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35007:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35008:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+
+##### 2026/12/28 13:00:01
+----- [Server@192.168.1.185:35004] Result:
+ 
+Node id: Server@192.168.1.185:35004
+Recipes: {bpmdmslf=[bpmdmslf, Content--bpmdmslf, Server@192.168.1.185:35006], bwhrgcek=[bwhrgcek, Content--bwhrgcek, Server@192.168.1.185:35007], ccrmktfh=[ccrmktfh, Content--ccrmktfh, Server@192.168.1.185:35003], diallugt=[diallugt, Content--diallugt, Server@192.168.1.185:35001], dkalpcft=[dkalpcft, Content--dkalpcft, Server@192.168.1.185:35006], dksbtbul=[dksbtbul, Content--dksbtbul, Server@192.168.1.185:35002], dqawblju=[dqawblju, Content--dqawblju, Server@192.168.1.185:35003], dvrhutqp=[dvrhutqp, Content--dvrhutqp, Server@192.168.1.185:35003], efpmlqwl=[efpmlqwl, Content--efpmlqwl, Server@192.168.1.185:35004], hgrnyufs=[hgrnyufs, Content--hgrnyufs, Server@192.168.1.185:35000], hkobgtya=[hkobgtya, Content--hkobgtya, Server@192.168.1.185:35003], hpvpkvff=[hpvpkvff, Content--hpvpkvff, Server@192.168.1.185:35004], ipbwexqg=[ipbwexqg, Content--ipbwexqg, Server@192.168.1.185:35001], jwunsgtf=[jwunsgtf, Content--jwunsgtf, Server@192.168.1.185:35007], lfhktvac=[lfhktvac, Content--lfhktvac, Server@192.168.1.185:35003], lmihcwvx=[lmihcwvx, Content--lmihcwvx, Server@192.168.1.185:35003], mdnjmrkj=[mdnjmrkj, Content--mdnjmrkj, Server@192.168.1.185:35005], mpdesaaw=[mpdesaaw, Content--mpdesaaw, Server@192.168.1.185:35005], nbtbgscm=[nbtbgscm, Content--nbtbgscm, Server@192.168.1.185:35005], nmwxbpyq=[nmwxbpyq, Content--nmwxbpyq, Server@192.168.1.185:35007], pgioncej=[pgioncej, Content--pgioncej, Server@192.168.1.185:35003], qmalmwug=[qmalmwug, Content--qmalmwug, Server@192.168.1.185:35009], qpppfyyy=[qpppfyyy, Content--qpppfyyy, Server@192.168.1.185:35000], rb^bhhqg=[rb^bhhqg, Content--rb^bhhqg, Server@192.168.1.185:35004], rbcatrbv=[rbcatrbv, Content--rbcatrbv, Server@192.168.1.185:35009], rcsmsodh=[rcsmsodh, Content--rcsmsodh, Server@192.168.1.185:35003], rjpfhned=[rjpfhned, Content--rjpfhned, Server@192.168.1.185:35001], tfcrcias=[tfcrcias, Content--tfcrcias, Server@192.168.1.185:35000], tpkjvpyq=[tpkjvpyq, Content--tpkjvpyq, Server@192.168.1.185:35004], vjpdedbl=[vjpdedbl, Content--vjpdedbl, Server@192.168.1.185:35007], vvraajgv=[vvraajgv, Content--vvraajgv, Server@192.168.1.185:35007], wapmdoyb=[wapmdoyb, Content--wapmdoyb, Server@192.168.1.185:35009], xydfhqcg=[xydfhqcg, Content--xydfhqcg, Server@192.168.1.185:35003], yalbejhw=[yalbejhw, Content--yalbejhw, Server@192.168.1.185:35004], ylbgguui=[ylbgguui, Content--ylbgguui, Server@192.168.1.185:35005]}
+Log: 
+Summary: Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Ack: Server@192.168.1.185:35005:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35006:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35003:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35004:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35001:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35002:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35000:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35009:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35007:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35008:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+
+##### 2026/12/28 13:00:01
+----- [Server@192.168.1.185:35005] Result:
+ 
+Node id: Server@192.168.1.185:35005
+Recipes: {bpmdmslf=[bpmdmslf, Content--bpmdmslf, Server@192.168.1.185:35006], bwhrgcek=[bwhrgcek, Content--bwhrgcek, Server@192.168.1.185:35007], ccrmktfh=[ccrmktfh, Content--ccrmktfh, Server@192.168.1.185:35003], diallugt=[diallugt, Content--diallugt, Server@192.168.1.185:35001], dkalpcft=[dkalpcft, Content--dkalpcft, Server@192.168.1.185:35006], dksbtbul=[dksbtbul, Content--dksbtbul, Server@192.168.1.185:35002], dqawblju=[dqawblju, Content--dqawblju, Server@192.168.1.185:35003], dvrhutqp=[dvrhutqp, Content--dvrhutqp, Server@192.168.1.185:35003], efpmlqwl=[efpmlqwl, Content--efpmlqwl, Server@192.168.1.185:35004], hgrnyufs=[hgrnyufs, Content--hgrnyufs, Server@192.168.1.185:35000], hkobgtya=[hkobgtya, Content--hkobgtya, Server@192.168.1.185:35003], hpvpkvff=[hpvpkvff, Content--hpvpkvff, Server@192.168.1.185:35004], ipbwexqg=[ipbwexqg, Content--ipbwexqg, Server@192.168.1.185:35001], jwunsgtf=[jwunsgtf, Content--jwunsgtf, Server@192.168.1.185:35007], lfhktvac=[lfhktvac, Content--lfhktvac, Server@192.168.1.185:35003], lmihcwvx=[lmihcwvx, Content--lmihcwvx, Server@192.168.1.185:35003], mdnjmrkj=[mdnjmrkj, Content--mdnjmrkj, Server@192.168.1.185:35005], mpdesaaw=[mpdesaaw, Content--mpdesaaw, Server@192.168.1.185:35005], nbtbgscm=[nbtbgscm, Content--nbtbgscm, Server@192.168.1.185:35005], nmwxbpyq=[nmwxbpyq, Content--nmwxbpyq, Server@192.168.1.185:35007], pgioncej=[pgioncej, Content--pgioncej, Server@192.168.1.185:35003], qmalmwug=[qmalmwug, Content--qmalmwug, Server@192.168.1.185:35009], qpppfyyy=[qpppfyyy, Content--qpppfyyy, Server@192.168.1.185:35000], rb^bhhqg=[rb^bhhqg, Content--rb^bhhqg, Server@192.168.1.185:35004], rbcatrbv=[rbcatrbv, Content--rbcatrbv, Server@192.168.1.185:35009], rcsmsodh=[rcsmsodh, Content--rcsmsodh, Server@192.168.1.185:35003], rjpfhned=[rjpfhned, Content--rjpfhned, Server@192.168.1.185:35001], tfcrcias=[tfcrcias, Content--tfcrcias, Server@192.168.1.185:35000], tpkjvpyq=[tpkjvpyq, Content--tpkjvpyq, Server@192.168.1.185:35004], vjpdedbl=[vjpdedbl, Content--vjpdedbl, Server@192.168.1.185:35007], vvraajgv=[vvraajgv, Content--vvraajgv, Server@192.168.1.185:35007], wapmdoyb=[wapmdoyb, Content--wapmdoyb, Server@192.168.1.185:35009], xydfhqcg=[xydfhqcg, Content--xydfhqcg, Server@192.168.1.185:35003], yalbejhw=[yalbejhw, Content--yalbejhw, Server@192.168.1.185:35004], ylbgguui=[ylbgguui, Content--ylbgguui, Server@192.168.1.185:35005]}
+Log: 
+Summary: Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Ack: Server@192.168.1.185:35005:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35006:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35003:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35004:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35001:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35002:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35000:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35009:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35007:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+Server@192.168.1.185:35008:   Server@192.168.1.185:35005:   3
+Server@192.168.1.185:35006:   1
+Server@192.168.1.185:35003:   8
+Server@192.168.1.185:35004:   4
+Server@192.168.1.185:35001:   2
+Server@192.168.1.185:35002:   0
+Server@192.168.1.185:35000:   2
+Server@192.168.1.185:35009:   2
+Server@192.168.1.185:35007:   4
+Server@192.168.1.185:35008:   -1000
+
+================================================

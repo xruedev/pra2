@@ -160,15 +160,26 @@ public class ServerData {
 	public synchronized void applyOperation(Operation op){
 		if (op == null || op.getTimestamp() == null)
 			return;
-		// ToDo: For phase 2 remove operations are ignored, update in next phases
-		if (op.getType() != OperationType.ADD)
+		if (op.getType() == OperationType.REMOVE && ((RemoveOperation) op).getRecipeTimestamp() == null)
 			return;
 		if (!this.log.add(op))
 			return;
 		this.summary.updateTimestamp(op.getTimestamp());
 		if (this.ack != null)
 			this.ack.update(this.id, this.summary);
-		this.recipes.add(((AddOperation) op).getRecipe());
+		if (op.getType() == OperationType.ADD){
+			AddOperation addOp = (AddOperation) op;
+			if (!this.tombstones.contains(addOp.getTimestamp()))
+				this.recipes.add(addOp.getRecipe());
+		} else if (op.getType() == OperationType.REMOVE){
+			RemoveOperation removeOp = (RemoveOperation) op;
+			// the tombstone is registered even if the recipe is not present (yet)
+			if (!this.tombstones.contains(removeOp.getRecipeTimestamp()))
+				this.tombstones.add(removeOp.getRecipeTimestamp());
+			Recipe current = this.recipes.get(removeOp.getRecipeTitle());
+			if (current != null && current.getTimestamp().equals(removeOp.getRecipeTimestamp()))
+				this.recipes.remove(removeOp.getRecipeTitle());
+		}
 	}
 
 	public synchronized void mergeAckFromPartner(String nodeId, TimestampVector nodeSummary, TimestampMatrix partnerAck){
@@ -183,10 +194,27 @@ public class ServerData {
 	public synchronized void purgeLog(){
 		if (this.log != null && this.ack != null)
 			this.log.purgeLog(this.ack);
+		purgeTombstones();
 	}
 	
 	public synchronized void removeRecipe(String recipeTitle){
-		System.err.println("Error: removeRecipe method (recipesService.serverData) not yet implemented");
+		Recipe r = this.recipes.get(recipeTitle);
+		// guard when nothing to remove
+		if (r == null)
+			return;
+		Timestamp timestamp = nextTimestamp();
+		Operation op = new RemoveOperation(recipeTitle, r.getTimestamp(), timestamp);
+
+		this.log.add(op);
+		this.summary.updateTimestamp(timestamp);
+
+		// own row of the ack matrix = current summary
+		if (this.ack != null)
+			this.ack.update(this.id, this.summary);
+		this.recipes.remove(recipeTitle);
+		// the AddOperation of this version is deleted
+		if (!this.tombstones.contains(r.getTimestamp()))
+			this.tombstones.add(r.getTimestamp());
 	}
 	
 	private synchronized void purgeTombstones(){
@@ -194,11 +222,17 @@ public class ServerData {
 			return;
 		}
 		TimestampVector sum = ack.minTimestampVector();
-		
+		if (sum == null){
+			return;
+		}
 		List<Timestamp> newTombstones = new Vector<Timestamp>();
 		for(int i=0; i<tombstones.size(); i++){
-			if (tombstones.get(i).compare(sum.getLast(tombstones.get(i).getHostid()))>0){
-				newTombstones.add(tombstones.get(i));
+			Timestamp t = tombstones.get(i);
+			Timestamp last = sum.getLast(t.getHostid());
+			if (last == null){
+				newTombstones.add(t);
+			} else if (t.compare(last) > 0){
+				newTombstones.add(t);
 			}
 		}
 		tombstones = newTombstones;
