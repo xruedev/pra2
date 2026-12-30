@@ -71,8 +71,8 @@ public class WorkerInitHandler implements HandlerInitWorker {
 		serverData.setSessionDelay(Long.parseLong((String)params.get("sessionDelay"))*1000);
 		serverData.setSessionPeriod(Long.parseLong((String)params.get("sessionPeriod"))*1000);
 		
-		serverData.setNumberSessions(Integer.parseInt((String)params.get("numSes"))*1000);
-		serverData.setPropagationDegree(Integer.parseInt((String)params.get("propDegree"))*1000);
+		serverData.setNumberSessions(Integer.parseInt((String)params.get("numSes")));
+		serverData.setPropagationDegree(Integer.parseInt((String)params.get("propDegree")));
 
 		// params 3 to 10: simulation parameters
 		SimulationData.getInstance().setSimulationStop(Integer.parseInt((String)params.get("simulationStop"))*1000);
